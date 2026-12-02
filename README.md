@@ -5,7 +5,7 @@
 ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white&style=flat-square)
 ![Express.js](https://img.shields.io/badge/Express.js-0F0F0F?logo=express&logoColor=white&style=flat-square)
-![Open-Meteo](https://img.shields.io/badge/API-Open--Meteo-C46B05?logo=openmeteo&logoColor=white&style=flat-square)
+![Visual Crossing](https://img.shields.io/badge/API-Visual_Crossing-C46B05?logo=openmeteo&logoColor=white&style=flat-square)
 
 Raincheck is a simple weather displayer built with React, Javascript, and Express.
 
@@ -19,7 +19,7 @@ Raincheck is a simple weather displayer built with React, Javascript, and Expres
 
 * **Frontend:** React, JavaScript, Vite
 * **Backend:** Node.js, Express.js
-* **Weather API:** Open-Meteo
+* **Weather API:** Visual Crossing
 * **Development Tools:** Git, GitHub
 
 ## Setup Instructions
